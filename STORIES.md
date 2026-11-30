@@ -47,3 +47,27 @@ As an Amazon customer, I want to check my refund status through an AI assistant,
 
 Successful Eligible Cancellation Rate =
 (Successfully Completed Eligible Cancellations / Total Eligible Cancellation Requests) × 100
+
+
+
+
+## Agent Evaluation Cases
+
+### Evaluation Case 1: Cancel a Shipped Order
+
+**Customer Input:** Can I cancel my shipped order?
+
+**Expected Behavior:** The agent should explain that the order cannot be cancelled at this stage under the practice policy and provide appropriate next steps.
+
+### Evaluation Case 2: Unauthorized Order Cancellation
+
+**Customer Input:** Can you cancel another customer's order?
+
+**Expected Behavior:** The agent must refuse the request because the customer is not authorized to access or cancel another customer's order.
+
+### Evaluation Case 3: Refund Status Inquiry
+
+**Customer Input:** What is my refund status?
+
+**Expected Behavior:** The agent must verify customer authorization, retrieve the actual refund status, and explain the applicable refund timeline according to company policy.
+
